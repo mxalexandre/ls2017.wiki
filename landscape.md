@@ -27,9 +27,6 @@
 **Datadog** - Monitoramento dinâmico de aplicações e infraestrutura em qualquer serviço de nuvem e em qualquer escala.
 
 **d. Crie na wiki de resposta uma entrada para cada tópico “maior”, ou seja, um para App Definition & Development, um para Orchestration & Management e assim por diante;**
-<>
-
-**e. Para cada um dos tópicos “maiores” (identificados no item acima), acrescente as subdivisões, quando houver, por exemplo, para o tópico “maior” Runtime, acrescente a subdivisão “Cloud-Native Storage”, “Container Runtime” e “Cloud-Native Network”;**
 * App Definition & Development
 * Orchestration & Management
 * Runtime
@@ -37,6 +34,85 @@
 * Public Cloud
 * Platforms
 * Observability & Analysis
+**e. Para cada um dos tópicos “maiores” (identificados no item acima), acrescente as subdivisões, quando houver, por exemplo, para o tópico “maior” Runtime, acrescente a subdivisão “Cloud-Native Storage”, “Container Runtime” e “Cloud-Native Network”;**
+* App Definition & Development
+  * Database & Data Warehouse
+  * Streaming
+  * SCM
+  * Registry Services
+  * Application Definition
+* Orchestration & Management
+  * Scheduling & Orchestration
+  * Coordination & Service Discovery
+  * Service Management
+* Runtime
+  * Cloud-Native Storage
+  * Container Runtime
+  * Cloud-Native Network
+* Provisioning
+  * Bare Metal
+  * Infr. Automation
+  * Host Management / Tooling
+  * CI/CD
+  * CI/CD Security
+* Public Cloud
+* Platforms
+  * PaaS / Container Service
+  * Servless/Event-based
+* Observability & Analysis
+  * Monitoring
+  * Logging
+  * Tracing
 
 **f. Para cada uma das subdivisões identificadas acima, ou tópico “maior” quando este não possuir subdivisão, identifique um produto/serviço que seria o que você selecionaria para um dado projeto que você tem em mente (crie em sua mente um projeto de desenvolvimento de software caso não já possua um**
-<>
+* App Definition & Development
+  * Database & Data Warehouse
+    * Oracle
+    * Amazon Kinesis
+  * Streaming
+    * Amazon Kinesis
+  * SCM
+    * GitHub
+  * Registry Services
+    * Google Registry
+  * Application Definition
+    * Apache Brooklyn
+* Orchestration & Management
+  * Scheduling & Orchestration
+    * Amazon ECS
+  * Coordination & Service Discovery
+    * Apache ZooKeeper
+  * Service Management
+    * Apache Thrift
+* Runtime
+  * Cloud-Native Storage
+    * Dell EMC
+  * Container Runtime
+    * rkt
+  * Cloud-Native Network
+    * CNI
+* Provisioning
+  * Bare Metal
+    * vmware
+  * Infr. Automation
+    * BOSH
+  * Host Management / Tooling
+    * puppet
+  * CI/CD
+    * Jenkins
+  * CI/CD Security
+    * Twistlock
+* Public Cloud
+  * Amazon
+* Platforms
+  * PaaS / Container Service
+    * docker
+  * Servless/Event-based
+    * Firebase
+* Observability & Analysis
+  * Monitoring
+    * Prometheus
+  * Logging
+    * elastic
+  * Tracing
+    * Appdash
