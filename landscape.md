@@ -34,6 +34,7 @@
 * Public Cloud
 * Platforms
 * Observability & Analysis
+
 **e. Para cada um dos tópicos “maiores” (identificados no item acima), acrescente as subdivisões, quando houver, por exemplo, para o tópico “maior” Runtime, acrescente a subdivisão “Cloud-Native Storage”, “Container Runtime” e “Cloud-Native Network”;**
 * App Definition & Development
   * Database & Data Warehouse
