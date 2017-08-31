@@ -117,3 +117,9 @@
     * elastic
   * Tracing
     * Appdash
+
+-----
+
+**Atividade Supervisionada**
+
+Conhecer todas as ferramentas apresentadas no <https://github.com/cncf/landscape> é praticamente impossível e também desnecessário, mas é claro que é muito bom conhecer boa parte delas, e o mais importante, saber o que você precisa e onde pesquisar quando precisar.
