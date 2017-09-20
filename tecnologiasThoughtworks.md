@@ -4,7 +4,7 @@
 ## Técnicas
 
 * Pipeline como código
-  * LambdaCD
+  * LambdaCD - http://www.lambda.cd/
 
 *Encriptação de código fonte
   * Git-Crypt
