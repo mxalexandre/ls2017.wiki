@@ -1,8 +1,20 @@
 # STAN
 
-## Alguams Funcionalidades
+## Análise de Estrutura
+Análise de estrutura vai além de apenas utilização de métricas para verificar o que está dentro e o que está fora do padrão.
 
-### ToDO
+Um aspecto importante é a visualização e é isso que esta ferramenta prioriza.
+
+A ferramenta vê a analise de estrutura como uma tarefa de desenvolvimento. E a ferramenta também é muito útil quando se deseja verificar a qualidade geral da arquitetura do software. Além de gráficos a ferramenta também disponibiliza relatórios.
+
+O STAN permite que você faça a analise de estrutura para Java. A ferramenta faz a analise do byte code, além do código fonte. Isso significa que você não precisa do código fonte para realizar uma análise de estrutura, já que, você pode analisar qualquer código java compilado.
+
+### Algumas funcionalidades da ferramenta
+
+ - Análise de Dependência
+ - Métricas de Qualidade
+ - Geração de Relatórios
+ - Integração com Eclipse
 
 ### Utilizando a ferramenta
 Primeiramente eu instalei a ferramenta através do Marketplace do Eclipse.
