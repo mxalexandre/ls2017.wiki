@@ -1,30 +1,22 @@
-# JARCHITECT
+# STAN
 
 ## Alguams Funcionalidades
 
-### CQLinq
-Suporte para Query através do LINQ (CQLinq) para facilmente escrever regras customisadas e códigos query.
+### ToDO
 
-### Estimação de Débito Técnico
-Para cada issue, o custo para correção e a severidade são estimadas através de fórumas C# customizadas.
+### Utilizando a ferramenta
+Primeiramente eu instalei a ferramenta através do Marketplace do Eclipse.
 
-### Quality Gates
-Quality Gates são queries C# LINQ (CQLinq) que iplementam critérios PASS/FAIL para qualidade de código.
+Para executar a estrutura de análise do STAN, basta selecionar o pacote, pasta e/ou arquivo JAR que eu desejo analisar e escolher a opção “Run as… Structure Analysis” no menu contexto.
 
-### Gestão de Issues
-Explore seu set de issues em alguns cliques e foque seus esforços onde for urgente e importante.
+Após o STAN analisar o código selecionado, o Eclipse vai alternar para ao perspectiva do STAN, permitindo que seja explorada a estrutura do código.
 
-### Métricas de Qualidade de Código
-LOC (linhas de código), complexidade ciclomática, acoplamento, profundidade de aninhamento, classificação e etc. JArchitect suporta isso tudo e muito mais.
+Eu utilizei para análise um projeto bem simples de uma disciplina passada que tenho em meu repositório.
 
-### Diagramas
-Observe o código de uma maneira muito mais simples através de diagramas.
+![Imagem 1 - Análise de Estrutura STAN](https://github.com/mxalexandre/ls2017/blob/master/assets/Stan1.png)
 
-### Integração entre Plugins
-Você pode usar JArchitect juntamente com outros plugins como PMD, FindBugs, CheckStyle e CPD.
+![Imagem 2 - Análise de Estrutura STAN](https://github.com/mxalexandre/ls2017/blob/master/assets/Stan2.png)
 
-### Compare diferença de  Builds e Códigos
-Compare duas versões de um código base e veja a diferença e mudanças de código.
+![Imagem 3 - Análise de Estrutura STAN](https://github.com/mxalexandre/ls2017/blob/master/assets/Stan3.png)
 
-### Trend Monitoring
-Get Trend Charts about pretty much any code metrics to master the evolution of your application.
+![Imagem 4 - Análise de Estrutura STAN](https://github.com/mxalexandre/ls2017/blob/master/assets/Stan4.png)
