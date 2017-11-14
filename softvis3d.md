@@ -1,7 +1,9 @@
-(a) veja exemplos de uso desta ferramenta;
+## SoftVis3D
+Esta ferramenta usa uma code city view, uma metáfora com com uma cidade que auxilia na visualização e navegação através do ambiente.
+Uma outra vantagem desta ferramenta é a possibilidade de usar as mesmas métricas já definidas no Sonar.
 
-(b) para os exemplos observados identifique quais são as informações relevantes que a ferramenta auxilia a obtenção;
+### Impressão ao usar o SoftVis3D
+A ferramenta é ótima, já que os gráficos com a metáfora de cidade torna a análise muito mais fácil e intuitiva além de menos cansativa. A ferramenta é muito fácil de utilizar e de instalar, o que também é um ponto positivo.
 
-(c) faça uma avaliação de um parágrafo sobre a ferramenta (você pode esclarecer porque considera a ferramenta útil ou não). Registre os resultados na wiki softvis3d.
-
-Atividades supervisionadas (1 hora): instale a ferramenta e faça uso sobre um software de sua escolha. Registre o resultado no seu repositório na wiki softvis3d.
+### Utilizando a ferramenta
+![SoftVis3D](https://github.com/mxalexandre/ls2017/blob/master/assets/softvis3d.png)
